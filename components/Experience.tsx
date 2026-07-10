@@ -20,7 +20,7 @@ const Experience: React.FC<{}> = () => {
               alt={"Asif Siddiqui - UX Experience"}
             />
             <p className="text-gray-300 ">
-              <span className="font-semibold">Pizeonfly /</span> Software Engineer
+              <span className="font-semibold"> /</span> Software Engineer
             </p>
           </div>
           <p className="text-gray-300 md:pt-0 pt-3">
